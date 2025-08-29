@@ -1,0 +1,23 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # As regras recomendadas do `package:flutter_lints/flutter.yaml` já estão
+  # ativadas pela linha `include` acima.
+  #
+  # A seção de regras abaixo pode ser usada para habilitar regras adicionais
+  # ou fazer pequenas customizações que não conflitem com as boas práticas.
+  rules:
+  # Exemplo de uma regra adicional que pode ser habilitada:
+  prefer_single_quotes: true
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options
